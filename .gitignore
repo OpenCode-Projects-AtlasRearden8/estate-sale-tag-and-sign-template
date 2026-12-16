@@ -1,6 +1,12 @@
-node_modules/
-.DS_Store
 *.log
 *.pdf
+*.pyc
+.DS_Store
+.env
+.env.*
 .preview/
+.venv/
 .verify/
+__pycache__/
+dist/*.tmp
+node_modules/
