@@ -1,0 +1,12 @@
+{
+  "name": "estate-sale-kit",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A free, local-first print kit for estate sale item tags, category signs, bundle labels, and room checklists.",
+  "type": "module",
+  "scripts": {
+    "test": "node --test"
+  },
+  "license": "MIT",
+  "author": "Asdale Dynamics, LLC"
+}

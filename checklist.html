@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Editable estate sale room checklist: two printable room cards per letter sheet with ten steps, a room lead, tag goal, and notes.">
+  <meta name="theme-color" content="#f2e9d9">
+  <title>Room Checklist — Estate Sale Kit</title>
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/styles.css">
+  <script src="js/app.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <header class="site-header no-print">
+    <div class="header-inner">
+      <a class="brand" href="index.html" aria-label="Estate Sale Kit home">
+        <svg class="brand-mark" viewBox="0 0 48 48" aria-hidden="true" focusable="false">
+          <rect width="48" height="48" rx="12" fill="currentColor"/>
+          <path d="M14 12h13l8 8-12 15-14-14V12Z" fill="#fffdf8"/>
+          <circle cx="19" cy="17.5" r="2.3" fill="currentColor"/>
+        </svg>
+        <span class="brand-text">
+          <span class="brand-name">Estate Sale Kit</span>
+          <span class="brand-by">by Asdale Dynamics</span>
+        </span>
+      </a>
+      <nav class="site-nav" aria-label="Main">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="tags.html">Item tags</a></li>
+          <li><a href="signs.html">Category signs</a></li>
+          <li><a href="bundles.html">Bundle labels</a></li>
+          <li><a href="checklist.html" aria-current="page">Room checklist</a></li>
+          <li><a href="sample-sale.html">Sample sale</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" tabindex="-1" data-sheet-root>
+    <div class="wrap">
+      <header class="page-head">
+        <div>
+          <p class="eyebrow">Sheet 04 · Room checklist</p>
+          <h1>Room checklist</h1>
+          <p class="page-lead">Give every room a lead, a tag goal, and the same ten-step walkthrough. Helpers can see what is finished, what is still open, and where the fragile or untested items are hiding.</p>
+        </div>
+        <aside class="page-tip no-print" aria-label="Room checklist tips">
+          <h2 class="tip-title">Before you print</h2>
+          <ul>
+            <li>Two room checklists print on one letter sheet.</li>
+            <li>Choose a lead and a tag goal for each room so "done" is easy to see.</li>
+            <li>Keep room notes to about three lines so the printed sheet stays tidy.</li>
+          </ul>
+        </aside>
+      </header>
+
+      <div class="toolbar no-print" role="group" aria-label="Room checklist actions">
+        <button class="btn btn-accent" type="button" data-action="print">Print checklists</button>
+        <button class="btn" type="button" data-action="add">Add room checklist</button>
+        <button class="btn btn-quiet" type="button" data-action="clear">Clear sheet</button>
+        <button class="btn btn-quiet" type="button" data-action="reset">Restore samples</button>
+        <p class="save-status" data-status role="status" aria-live="polite">Edits save in this browser.</p>
+      </div>
+      <p class="sheet-note no-print">Click any field to edit and check off steps as you go. Checked steps stay checked when you come back in this browser.</p>
+      <p class="empty-state" data-empty-state hidden>No room checklists on this sheet. Choose "Add room checklist" to make one, or "Restore samples" to bring back the filled example.</p>
+
+      <section class="sheet" aria-label="Room checklist sheet">
+        <div class="print-grid checklist-grid" data-collection="checklist" data-storage-key="estate-sale-kit:checklist:v1" data-noun="room checklist" data-template="room-template">
+          <div class="print-item">
+            <div class="item-actions no-print">
+              <button class="mini-btn" type="button" data-action="duplicate" aria-label="Duplicate room checklist: Kitchen">Duplicate</button>
+              <button class="mini-btn mini-btn-danger" type="button" data-action="remove" aria-label="Remove room checklist: Kitchen">Remove</button>
+            </div>
+            <article class="print-card room-card">
+              <div class="room-top">
+                <span>Room checklist</span>
+                <span class="room-code">ROOM <span contenteditable="true" role="textbox" aria-label="Room number" aria-multiline="false" data-field="code" data-hint="00">01</span></span>
+              </div>
+              <div class="room-heading">
+                <h2 class="room-name" contenteditable="true" role="textbox" aria-label="Room name" aria-multiline="false" data-field="room" data-hint="Room name">Kitchen</h2>
+                <div class="room-meta">
+                  <span class="meta-field"><span class="meta-label">Lead</span><span contenteditable="true" role="textbox" aria-label="Room lead" aria-multiline="false" data-field="lead" data-hint="Name">Maya</span></span>
+                  <span class="meta-field"><span class="meta-label">Tag goal</span><span contenteditable="true" role="textbox" aria-label="Tag goal" aria-multiline="false" data-field="goal" data-hint="00 tags">25 tags</span></span>
+                </div>
+              </div>
+              <div class="task-list">
+                <label class="task"><input type="checkbox" data-field="task-1" checked><span>Walk the room and remove trash or donations.</span></label>
+                <label class="task"><input type="checkbox" data-field="task-2" checked><span>Open every drawer, cabinet, closet, and storage bin.</span></label>
+                <label class="task"><input type="checkbox" data-field="task-3" checked><span>Group loose items into lots or bundles.</span></label>
+                <label class="task"><input type="checkbox" data-field="task-4" checked><span>Test lamps, appliances, and power tools.</span></label>
+                <label class="task"><input type="checkbox" data-field="task-5" checked><span>Clean surfaces and photograph large items.</span></label>
+                <label class="task"><input type="checkbox" data-field="task-6" checked><span>Price each item or bundle and attach a tag.</span></label>
+                <label class="task"><input type="checkbox" data-field="task-7"><span>Set aside items that are broken, recalled, or unsafe.</span></label>
+                <label class="task"><input type="checkbox" data-field="task-8" checked><span>Stage furniture to keep a clear shopper aisle.</span></label>
+                <label class="task"><input type="checkbox" data-field="task-9" checked><span>Count tagged items and record the total.</span></label>
+                <label class="task"><input type="checkbox" data-field="task-10"><span>Final walkthrough before the doors open.</span></label>
+              </div>
+              <div class="room-notes">
+                <span class="notes-label">Room notes</span>
+                <div class="notes-text" contenteditable="true" role="textbox" aria-label="Room notes" aria-multiline="false" data-field="note" data-hint="What should the next helper know?">Check upper cabinets, the pantry, and under the sink. Keep one aisle clear for shoppers.</div>
+              </div>
+              <div class="room-foot" aria-hidden="true"><span>Final walkthrough by: ______________</span><span>Doors open: ________</span></div>
+            </article>
+          </div>
+
+          <div class="print-item">
+            <div class="item-actions no-print">
+              <button class="mini-btn" type="button" data-action="duplicate" aria-label="Duplicate room checklist: Primary Bedroom &amp; Closet">Duplicate</button>
+              <button class="mini-btn mini-btn-danger" type="button" data-action="remove" aria-label="Remove room checklist: Primary Bedroom &amp; Closet">Remove</button>
+            </div>
+            <article class="print-card room-card">
+              <div class="room-top">
+                <span>Room checklist</span>
+                <span class="room-code">ROOM <span contenteditable="true" role="textbox" aria-label="Room number" aria-multiline="false" data-field="code" data-hint="00">02</span></span>
+              </div>
+              <div class="room-heading">
+                <h2 class="room-name" contenteditable="true" role="textbox" aria-label="Room name" aria-multiline="false" data-field="room" data-hint="Room name">Primary Bedroom &amp; Closet</h2>
+                <div class="room-meta">
+                  <span class="meta-field"><span class="meta-label">Lead</span><span contenteditable="true" role="textbox" aria-label="Room lead" aria-multiline="false" data-field="lead" data-hint="Name">Jo</span></span>
+                  <span class="meta-field"><span class="meta-label">Tag goal</span><span contenteditable="true" role="textbox" aria-label="Tag goal" aria-multiline="false" data-field="goal" data-hint="00 tags">18 tags</span></span>
+                </div>
+              </div>
+              <div class="task-list">
+                <label class="task"><input type="checkbox" data-field="task-1" checked><span>Walk the room and remove trash or donations.</span></label>
+                <label class="task"><input type="checkbox" data-field="task-2" checked><span>Open every drawer, cabinet, closet, and storage bin.</span></label>
+                <label class="task"><input type="checkbox" data-field="task-3" checked><span>Group loose items into lots or bundles.</span></label>
+                <label class="task"><input type="checkbox" data-field="task-4"><span>Test lamps, appliances, and power tools.</span></label>
+                <label class="task"><input type="checkbox" data-field="task-5" checked><span>Clean surfaces and photograph large items.</span></label>
+                <label class="task"><input type="checkbox" data-field="task-6" checked><span>Price each item or bundle and attach a tag.</span></label>
+                <label class="task"><input type="checkbox" data-field="task-7" checked><span>Set aside items that are broken, recalled, or unsafe.</span></label>
+                <label class="task"><input type="checkbox" data-field="task-8"><span>Stage furniture to keep a clear shopper aisle.</span></label>
+                <label class="task"><input type="checkbox" data-field="task-9"><span>Count tagged items and record the total.</span></label>
+                <label class="task"><input type="checkbox" data-field="task-10"><span>Final walkthrough before the doors open.</span></label>
+              </div>
+              <div class="room-notes">
+                <span class="notes-label">Room notes</span>
+                <div class="notes-text" contenteditable="true" role="textbox" aria-label="Room notes" aria-multiline="false" data-field="note" data-hint="What should the next helper know?">Empty every dresser drawer and closet shelf. Bag jewelry and small items as one lot.</div>
+              </div>
+              <div class="room-foot" aria-hidden="true"><span>Final walkthrough by: ______________</span><span>Doors open: ________</span></div>
+            </article>
+          </div>
+
+          <div class="print-item">
+            <div class="item-actions no-print">
+              <button class="mini-btn" type="button" data-action="duplicate" aria-label="Duplicate room checklist: Garage &amp; Tools">Duplicate</button>
+              <button class="mini-btn mini-btn-danger" type="button" data-action="remove" aria-label="Remove room checklist: Garage &amp; Tools">Remove</button>
+            </div>
+            <article class="print-card room-card">
+              <div class="room-top">
+                <span>Room checklist</span>
+                <span class="room-code">ROOM <span contenteditable="true" role="textbox" aria-label="Room number" aria-multiline="false" data-field="code" data-hint="00">03</span></span>
+              </div>
+              <div class="room-heading">
+                <h2 class="room-name" contenteditable="true" role="textbox" aria-label="Room name" aria-multiline="false" data-field="room" data-hint="Room name">Garage &amp; Tools</h2>
+                <div class="room-meta">
+                  <span class="meta-field"><span class="meta-label">Lead</span><span contenteditable="true" role="textbox" aria-label="Room lead" aria-multiline="false" data-field="lead" data-hint="Name">Sam</span></span>
+                  <span class="meta-field"><span class="meta-label">Tag goal</span><span contenteditable="true" role="textbox" aria-label="Tag goal" aria-multiline="false" data-field="goal" data-hint="00 tags">22 tags</span></span>
+                </div>
+              </div>
+              <div class="task-list">
+                <label class="task"><input type="checkbox" data-field="task-1" checked><span>Walk the room and remove trash or donations.</span></label>
+                <label class="task"><input type="checkbox" data-field="task-2" checked><span>Open every drawer, cabinet, closet, and storage bin.</span></label>
+                <label class="task"><input type="checkbox" data-field="task-3" checked><span>Group loose items into lots or bundles.</span></label>
+                <label class="task"><input type="checkbox" data-field="task-4" checked><span>Test lamps, appliances, and power tools.</span></label>
+                <label class="task"><input type="checkbox" data-field="task-5"><span>Clean surfaces and photograph large items.</span></label>
+                <label class="task"><input type="checkbox" data-field="task-6"><span>Price each item or bundle and attach a tag.</span></label>
+                <label class="task"><input type="checkbox" data-field="task-7"><span>Set aside items that are broken, recalled, or unsafe.</span></label>
+                <label class="task"><input type="checkbox" data-field="task-8"><span>Stage furniture to keep a clear shopper aisle.</span></label>
+                <label class="task"><input type="checkbox" data-field="task-9"><span>Count tagged items and record the total.</span></label>
+                <label class="task"><input type="checkbox" data-field="task-10"><span>Final walkthrough before the doors open.</span></label>
+              </div>
+              <div class="room-notes">
+                <span class="notes-label">Room notes</span>
+                <div class="notes-text" contenteditable="true" role="textbox" aria-label="Room notes" aria-multiline="false" data-field="note" data-hint="What should the next helper know?">Test power tools outside. Keep blades and bits with their tools; mark anything broken.</div>
+              </div>
+              <div class="room-foot" aria-hidden="true"><span>Final walkthrough by: ______________</span><span>Doors open: ________</span></div>
+            </article>
+          </div>
+
+          <div class="print-item">
+            <div class="item-actions no-print">
+              <button class="mini-btn" type="button" data-action="duplicate" aria-label="Duplicate room checklist: Dining Room &amp; China">Duplicate</button>
+              <button class="mini-btn mini-btn-danger" type="button" data-action="remove" aria-label="Remove room checklist: Dining Room &amp; China">Remove</button>
+            </div>
+            <article class="print-card room-card">
+              <div class="room-top">
+                <span>Room checklist</span>
+                <span class="room-code">ROOM <span contenteditable="true" role="textbox" aria-label="Room number" aria-multiline="false" data-field="code" data-hint="00">04</span></span>
+              </div>
+              <div class="room-heading">
+                <h2 class="room-name" contenteditable="true" role="textbox" aria-label="Room name" aria-multiline="false" data-field="room" data-hint="Room name">Dining Room &amp; China</h2>
+                <div class="room-meta">
+                  <span class="meta-field"><span class="meta-label">Lead</span><span contenteditable="true" role="textbox" aria-label="Room lead" aria-multiline="false" data-field="lead" data-hint="Name">Maya</span></span>
+                  <span class="meta-field"><span class="meta-label">Tag goal</span><span contenteditable="true" role="textbox" aria-label="Tag goal" aria-multiline="false" data-field="goal" data-hint="00 tags">15 tags</span></span>
+                </div>
+              </div>
+              <div class="task-list">
+                <label class="task"><input type="checkbox" data-field="task-1" checked><span>Walk the room and remove trash or donations.</span></label>
+                <label class="task"><input type="checkbox" data-field="task-2" checked><span>Open every drawer, cabinet, closet, and storage bin.</span></label>
+                <label class="task"><input type="checkbox" data-field="task-3" checked><span>Group loose items into lots or bundles.</span></label>
+                <label class="task"><input type="checkbox" data-field="task-4"><span>Test lamps, appliances, and power tools.</span></label>
+                <label class="task"><input type="checkbox" data-field="task-5" checked><span>Clean surfaces and photograph large items.</span></label>
+                <label class="task"><input type="checkbox" data-field="task-6" checked><span>Price each item or bundle and attach a tag.</span></label>
+                <label class="task"><input type="checkbox" data-field="task-7"><span>Set aside items that are broken, recalled, or unsafe.</span></label>
+                <label class="task"><input type="checkbox" data-field="task-8" checked><span>Stage furniture to keep a clear shopper aisle.</span></label>
+                <label class="task"><input type="checkbox" data-field="task-9"><span>Count tagged items and record the total.</span></label>
+                <label class="task"><input type="checkbox" data-field="task-10"><span>Final walkthrough before the doors open.</span></label>
+              </div>
+              <div class="room-notes">
+                <span class="notes-label">Room notes</span>
+                <div class="notes-text" contenteditable="true" role="textbox" aria-label="Room notes" aria-multiline="false" data-field="note" data-hint="What should the next helper know?">Price china as place settings or boxed bundles. Wrap fragile pieces before doors open.</div>
+              </div>
+              <div class="room-foot" aria-hidden="true"><span>Final walkthrough by: ______________</span><span>Doors open: ________</span></div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <template id="room-template" data-primary-field="room">
+        <div class="print-item">
+          <div class="item-actions no-print">
+            <button class="mini-btn" type="button" data-action="duplicate" aria-label="Duplicate this room checklist">Duplicate</button>
+            <button class="mini-btn mini-btn-danger" type="button" data-action="remove" aria-label="Remove this room checklist">Remove</button>
+          </div>
+          <article class="print-card room-card">
+            <div class="room-top">
+              <span>Room checklist</span>
+              <span class="room-code">ROOM <span contenteditable="true" role="textbox" aria-label="Room number" aria-multiline="false" data-field="code" data-hint="00"></span></span>
+            </div>
+            <div class="room-heading">
+              <h2 class="room-name" contenteditable="true" role="textbox" aria-label="Room name" aria-multiline="false" data-field="room" data-hint="Room name"></h2>
+              <div class="room-meta">
+                <span class="meta-field"><span class="meta-label">Lead</span><span contenteditable="true" role="textbox" aria-label="Room lead" aria-multiline="false" data-field="lead" data-hint="Name"></span></span>
+                <span class="meta-field"><span class="meta-label">Tag goal</span><span contenteditable="true" role="textbox" aria-label="Tag goal" aria-multiline="false" data-field="goal" data-hint="00 tags"></span></span>
+              </div>
+            </div>
+            <div class="task-list">
+              <label class="task"><input type="checkbox" data-field="task-1"><span>Walk the room and remove trash or donations.</span></label>
+              <label class="task"><input type="checkbox" data-field="task-2"><span>Open every drawer, cabinet, closet, and storage bin.</span></label>
+              <label class="task"><input type="checkbox" data-field="task-3"><span>Group loose items into lots or bundles.</span></label>
+              <label class="task"><input type="checkbox" data-field="task-4"><span>Test lamps, appliances, and power tools.</span></label>
+              <label class="task"><input type="checkbox" data-field="task-5"><span>Clean surfaces and photograph large items.</span></label>
+              <label class="task"><input type="checkbox" data-field="task-6"><span>Price each item or bundle and attach a tag.</span></label>
+              <label class="task"><input type="checkbox" data-field="task-7"><span>Set aside items that are broken, recalled, or unsafe.</span></label>
+              <label class="task"><input type="checkbox" data-field="task-8"><span>Stage furniture to keep a clear shopper aisle.</span></label>
+              <label class="task"><input type="checkbox" data-field="task-9"><span>Count tagged items and record the total.</span></label>
+              <label class="task"><input type="checkbox" data-field="task-10"><span>Final walkthrough before the doors open.</span></label>
+            </div>
+            <div class="room-notes">
+              <span class="notes-label">Room notes</span>
+              <div class="notes-text" contenteditable="true" role="textbox" aria-label="Room notes" aria-multiline="false" data-field="note" data-hint="What should the next helper know?"></div>
+            </div>
+            <div class="room-foot" aria-hidden="true"><span>Final walkthrough by: ______________</span><span>Doors open: ________</span></div>
+          </article>
+        </div>
+      </template>
+    </div>
+  </main>
+
+  <footer class="site-footer no-print">
+    <div class="footer-inner">
+      <div>
+        <p class="footer-brand">Estate Sale Kit</p>
+        <p class="footer-note">A free, local-first print template by <strong>Asdale Dynamics, LLC</strong>.</p>
+      </div>
+      <ul class="footer-links">
+        <li><a href="README.md">Read me</a></li>
+        <li><a href="LICENSE">MIT License</a></li>
+        <li><a href="sample-sale.html">Sample sale</a></li>
+      </ul>
+    </div>
+  </footer>
+</body>
+</html>
